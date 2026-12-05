@@ -3,7 +3,7 @@ module github.com/robertjndw/go-lti-tool
 go 1.25.0
 
 require (
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/lestrrat-go/jwx/v3 v3.4.0
 )
 
